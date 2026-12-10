@@ -1,0 +1,4 @@
+manifest/
+manifest.zip
+.DS_Store
+__pycache__/
